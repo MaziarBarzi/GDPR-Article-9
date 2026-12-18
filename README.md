@@ -66,6 +66,19 @@ and no data protection officer. Laws, court decisions, guidance and adequacy dec
 be out of date by the time you read them. Before you rely on any statement about the law, have a lawyer specialised
 in medical and data-protection law and a data protection officer confirm it for your facts.
 
+## Licence
+
+The guide and this README are licensed under the
+[Creative Commons Attribution 4.0 International licence (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/); the
+full text is in [LICENSE](LICENSE).
+
+You may share and adapt the material for any purpose, commercial use included. You must give appropriate credit, link
+to the licence, and say whether you changed it. A credit line could read:
+
+> "GDPR Article 9 in practice", https://github.com/MaziarBarzi/GDPR-Article-9, licensed under CC BY 4.0.
+
+The licence gives no warranty, and it does not make the guide legal advice (see above).
+
 ## Status
 
 As of December 2026. The date at the top of the guide says when it was last revised.
